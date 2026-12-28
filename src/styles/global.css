@@ -39,6 +39,9 @@
 @import './marketing/demo/resto-cart.css';
 @import './marketing/demo/resto-kds.css';
 
+/* Dedicated Service Landing Pages */
+@import './marketing/services/booking-landing.css';
+
 /* Tailwind Component & Utility classes */
 @tailwind components;
 @tailwind utilities;
